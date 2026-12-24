@@ -689,6 +689,23 @@
         display: block;
         animation: fadeUp 0.9s ease 0.55s both;
       }
+      /* recadinho final, depois do álbum */
+      .final-note {
+        display: none;
+        width: min(600px, calc(100vw - 40px));
+        margin: 72px auto 0;
+        align-self: center;
+        text-align: center;
+        font-size: clamp(1.45rem, 5.5vw, 1.75rem);
+        font-weight: 500;
+        line-height: 1.35;
+        color: rgba(255, 246, 227, 0.94);
+        transform: rotate(-0.6deg);
+      }
+      .stage.is-open .final-note {
+        display: block;
+        animation: fadeUp 0.9s ease 0.7s both;
+      }
       .album-grid {
         display: grid;
         grid-template-columns: 1fr 1fr;
@@ -1027,6 +1044,8 @@
           </figure>
         </div>
       </section>
+
+      <p class="final-note">infelizmente não estou com você nesse momento para ver a sua reação, e nem mesmo podendo ficar nas sua costas te dando um carinho enquanto você lê no seu iPhone bomba... queria retribuir aquele nosso momentos. Mas acredito que você tenha gostado, e seu presente vai chegar só não sei quando, mas eu to esperando e tão ansioso quanto você.</p>
 
       <div class="letter-actions">
         <a
