@@ -2,7 +2,7 @@
 <html lang="pt-BR">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, viewport-fit=cover" />
     <meta name="color-scheme" content="dark" />
     <link rel="icon" href="data:," />
         <title>Carta de Natal</title>
@@ -37,7 +37,8 @@
       }
 
       * { box-sizing: border-box; }
-      html, body { margin: 0; padding: 0; }
+      html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+      html, body { margin: 0; padding: 0; max-width: 100%; overflow-x: hidden; }
 
       body {
         font-family: "Caveat", cursive;
@@ -469,8 +470,9 @@
         --rule: 36px;
         display: none;
         position: relative;
-        width: min(640px, 94vw);
-        margin-top: 24px;
+        width: min(640px, calc(100vw - 32px));
+        margin: 24px auto 0;
+        align-self: center;
         text-align: left;
         color: var(--ink);
         background:
@@ -674,8 +676,9 @@
       /* ---------- mini álbum colado depois da carta ---------- */
       .album {
         display: none;
-        width: min(680px, 94vw);
-        margin-top: 64px;
+        width: min(680px, calc(100vw - 32px));
+        margin: 64px auto 0;
+        align-self: center;
         text-align: center;
       }
       .stage.is-open .album {
